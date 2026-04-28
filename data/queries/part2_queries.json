@@ -1,0 +1,62 @@
+[
+  {
+    "id": "p2_t1",
+    "kind": "targeted",
+    "query": "How did the crossbow wound that killed Richard the Lionheart happen, and who shot him?",
+    "note": "Specific detail (Chalus-Chabrol, Pierre Basile, inspecting without chainmail) lives only in the Richard article."
+  },
+  {
+    "id": "p2_t2",
+    "kind": "targeted",
+    "query": "What was the exact ransom paid for Richard I's release from captivity, and how was it raised in England?",
+    "note": "150,000 marks of silver, 25% levy on lay income; exclusive to the Richard article."
+  },
+  {
+    "id": "p2_t3",
+    "kind": "targeted",
+    "query": "Why did Henry VIII believe his marriage to Catherine of Aragon was cursed, and which Bible verse did he cite?",
+    "note": "Leviticus 20:21 reference and the lack-of-male-heir theology — exclusive to the Henry VIII article."
+  },
+  {
+    "id": "p2_t4",
+    "kind": "targeted",
+    "query": "What did Queen Elizabeth I say in her speech to the troops at Tilbury in 1588?",
+    "note": "The 'body of a weak and feeble woman' quote and the date August 9, 1588 — exclusive to the Elizabeth article."
+  },
+  {
+    "id": "p2_t5",
+    "kind": "targeted",
+    "query": "How many children did Queen Victoria have, and why was she called 'the grandmother of Europe'?",
+    "note": "Nine children born 1840-1857; Wilhelm II / Alexandra / George V as descendants. Exclusive to the Victoria article."
+  },
+  {
+    "id": "p2_c1",
+    "kind": "cross",
+    "query": "What were some major turning points in English history between the Middle Ages and the modern era?",
+    "note": "Broad enough to pull from both Simple English Wikipedia (general history) and all five new monarch articles. Good mixed-origin test."
+  },
+  {
+    "id": "p2_c2",
+    "kind": "cross",
+    "query": "How has the English monarchy changed its relationship with the Catholic Church over the centuries?",
+    "note": "Henry VIII's break with Rome, Elizabeth's settlement, Mary I's reversal — overlaps Wikipedia's Reformation and Catholicism articles."
+  },
+  {
+    "id": "p2_c3",
+    "kind": "cross",
+    "query": "What were the most famous military victories in English history?",
+    "note": "Hastings (William), Armada (Elizabeth), Crimean War / Empire expansion (Victoria) — plus Wikipedia's battle articles."
+  },
+  {
+    "id": "p2_c4",
+    "kind": "cross",
+    "query": "How did the British Empire grow during the 19th century, and what role did the monarchy play?",
+    "note": "Victoria and Empress of India — overlaps Wikipedia's British Empire / India / imperialism articles."
+  },
+  {
+    "id": "p2_c5",
+    "kind": "cross",
+    "query": "What were some famous royal marriages in European history?",
+    "note": "Henry VIII's six, Victoria/Albert, Elizabeth's non-marriages as diplomacy — overlaps Wikipedia's general royal-history articles."
+  }
+]

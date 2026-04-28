@@ -1,0 +1,17 @@
+# Core RAG stack.
+#
+# Note: we originally used chromadb as the vector store. The hnswlib
+# native binding crashed on the target Windows machine regardless of
+# version pin, so we swapped to a tiny pure-numpy persistent store
+# inside retriever.py (see its module docstring). chromadb is
+# therefore NOT a dependency.
+sentence-transformers>=3.0.0,<4.0
+datasets>=3.0.0,<4.0
+huggingface-hub>=0.24.0,<1.0
+numpy>=1.26.0,<2.0
+
+# Generator client (OpenAI-compatible; works with Ollama / OpenAI / UTSA endpoint)
+openai>=1.40.0
+
+# Supporting
+tqdm>=4.66.0

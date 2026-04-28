@@ -1,0 +1,42 @@
+[
+  {
+    "id": "p1_q1",
+    "query": "When was basketball invented?"
+  },
+  {
+    "id": "p1_q2",
+    "query": "Who was Alan Turing and what is he known for?"
+  },
+  {
+    "id": "p1_q3",
+    "query": "What causes earthquakes?"
+  },
+  {
+    "id": "p1_q4",
+    "query": "How does a vaccine work?"
+  },
+  {
+    "id": "p1_q5",
+    "query": "What is the capital of Bolivia?"
+  },
+  {
+    "id": "p1_q6",
+    "query": "What was the French Revolution?"
+  },
+  {
+    "id": "p1_q7",
+    "query": "How do bees make honey?"
+  },
+  {
+    "id": "p1_q8",
+    "query": "What are Van Gogh's most famous works?"
+  },
+  {
+    "id": "p1_q9",
+    "query": "How many moons does Saturn have?"
+  },
+  {
+    "id": "p1_q10",
+    "query": "What is the difference between a crab and a lobster?"
+  }
+]
